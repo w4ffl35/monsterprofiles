@@ -1,9 +1,30 @@
-# Monster profiles
+# Monster Profiles
 
-Basic symmetrical profile picture and stats generator
+Basic symmetrical profile picture and stats generator written in C++.
+
+## Prerequisites
+
+- CMake 3.22 or higher
+- C++23 compiler
+- `just` (optional, for task runner recipes)
+
+## Build and Run
 
 ```bash
-$ ./cmake-build-debug/monsters 
+cmake -S . -B build
+cmake --build build
+./build/monsters
+```
+
+Or with `just`:
+
+```bash
+just setup && just build && just run
+```
+
+Example output:
+
+```text
 ▒▉▒▉▉▒▉▒
 ▒▉▉▉▉▉▉▒
 ▉▉▉▉▉▉▉▉
@@ -22,4 +43,6 @@ DEFENSE: 5
 AGILITY: 10
 ```
 
-This is useful for educational purposes.
+## License
+
+Licensed under the [GNU General Public License v3.0](LICENSE).
